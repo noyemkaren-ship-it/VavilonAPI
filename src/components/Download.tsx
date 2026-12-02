@@ -1,8 +1,8 @@
 import { useState } from "react";
 
 export default function Download({
-  fileUrl = "/archive.zip",
-  fileName = "archive.zip",
+  fileUrl = "/zevs.zip",
+  fileName = "zevs.zip",
 }) {
   const [status, setStatus] = useState("idle"); // 'idle' | 'downloading' | 'done'
 
